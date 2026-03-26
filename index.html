@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tas Sekolah Kekinian</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  padding: 40px 20px;
+}
+
+h1 {
+  font-size: 2.5em;
+  animation: fadeIn 1.5s ease;
+}
+
+p {
+  opacity: 0.8;
+}
+
+.hero img {
+  width: 90%;
+  max-width: 400px;
+  border-radius: 20px;
+  margin-top: 20px;
+  animation: zoomIn 1.5s ease;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #facc15;
+  color: black;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  animation: pulse 1.5s infinite;
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 20px;
+  width: 250px;
+  transition: 0.3s;
+  animation: slideUp 1s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.price {
+  color: #facc15;
+  font-weight: bold;
+}
+
+footer {
+  margin-top: 50px;
+  opacity: 0.7;
+}
+
+/* ANIMASI */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes zoomIn {
+  from {transform: scale(0.8); opacity: 0;}
+  to {transform: scale(1); opacity: 1;}
+}
+
+@keyframes slideUp {
+  from {transform: translateY(50px); opacity: 0;}
+  to {transform: translateY(0); opacity: 1;}
+}
+
+@keyframes pulse {
+  0% {transform: scale(1);}
+  50% {transform: scale(1.05);}
+  100% {transform: scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container hero">
+  <h1>🎒 Tas Sekolah Kekinian</h1>
+  <p>Kuat • Stylish • Nyaman dipakai</p>
+  <img src="https://via.placeholder.com/400x250" alt="Tas">
+  <br>
+  <a href="https://wa.me/628xxxxxxxxxx" class="btn">ORDER SEKARANG</a>
+</div>
+
+<div class="container">
+  <h2>👜 Produk Kami</h2>
+
+  <div class="products">
+
+    <div class="card">
+      <h3>Tas Premium</h3>
+      <p>Anti air, kuat, banyak kantong</p>
+      <p class="price">Rp120.000</p>
+    </div>
+
+    <div class="card">
+      <h3>Tas Sporty</h3>
+      <p>Ringan, stylish, muat banyak</p>
+      <p class="price">Rp95.000</p>
+    </div>
+
+    <div class="card">
+      <h3>Tas Laptop</h3>
+      <p>Muat 14 inch, aman & empuk</p>
+      <p class="price">Rp150.000</p>
+    </div>
+
+  </div>
+</div>
+
+<div class="container">
+  <h2>🔥 Promo</h2>
+  <p>Diskon 10% untuk pembelian pertama!</p>
+</div>
+
+<div class="container">
+  <h2>⭐ Testimoni</h2>
+  <p>⭐⭐⭐⭐⭐ "Tasnya bagus banget!"</p>
+  <p>⭐⭐⭐⭐⭐ "Anak saya suka!"</p>
+</div>
+
+<div class="container">
+  <a href="https://wa.me/628xxxxxxxxxx" class="btn">BELI SEKARANG</a>
+</div>
+
+<footer>
+  <p>Instagram: @tassekolahkeren</p>
+</footer>
+
+</body>
+</html>
